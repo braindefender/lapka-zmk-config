@@ -123,6 +123,7 @@
                 &macro_param_1to1 &kp PARAM_1
             &macro_pause_for_release
             &macro_tap
+                &macro_param_1to1
                 &m_release_key_twice PARAM_1
         )
 
@@ -222,6 +223,7 @@
         compatible = "zmk,keymap";
 
         def_layer {
+            display-name = "Base";
             bindings = <
 ___         _ Q         _ W         _ E         _ R         _ T         _ Y         _ U         _ I         _ O         _ P         ___
 ___         _ A         _ S         _ D         _ F         _ G         _ H         _ J         _ K         _ L         _ Tilde     ___
@@ -231,6 +233,7 @@ ___         _ Z         _ X         _ C         _ V         _ B         _ N     
         };
 
         gam_layer {
+            display-name = "Game";
             bindings = <
 ___         _ TAB       _ Q         _ W         _ E         _ R         ___         ___         _ UP        ___         _ TAB       ___
 ___         _ LSFT      _ A         _ S         _ D         _ F         ___         _ LEFT      _ DOWN      _ RIGHT     _ RSFT      ___
@@ -240,6 +243,7 @@ ___         _ LCTRL     _ Z         _ X         _ C         _ V         ___     
         };
 
         gfn_layer {
+            display-name = "Fn";
             bindings = <
 ___         _ N5        _ N1        _ N2        _ N3        _ N4        ___          ___        ___         ___         ___            ___
 ___         _ N0        _ N6        _ N7        _ N8        _ N9        BT_Toggle    BT_1       BT_2        BT_3        BT_Clear       ___
@@ -249,6 +253,7 @@ ___         _ G         _ J         _ I         _ M         _ T         _ KP_NUM
         };
 
         nav_layer {
+            display-name = "Nav";
             bindings = <
 ___         &swap_ctrl  &swap_lalt  &swap_lgui  ___         _ ESC       _ ESC       _ HOME      _ END       _ BSPC      _ DEL       ___
 ___         &cm_gui     &cm_alt     &cm_ctl     &cm_sft     _ RET       _ RET       _ LEFT      _ DOWN      _ UP        _ RIGHT     ___
@@ -258,6 +263,7 @@ ___         _ PrevSpace _ NextSpace &tog GAM    _ PSCRN     _ TAB       _ TAB   
         };
 
         sym_layer {
+            display-name = "Sym";
             bindings = <
 ___         _ N1        _ N2        _ N3        _ N4        _ N5        _ N6        _ N7        _ N8        _ N9        _ N0        ___
 ___         _ Tilde     _ Grave     _ SQuot     _ DQuot     _ Minus     _ Plus      &cm_sft     &cm_ctl     &cm_alt     &cm_gui     ___
@@ -267,6 +273,7 @@ ___         _ Backslash ___         _ Semicolon _ Comma     _ Under     _ Equal 
         };
 
         num_layer {
+            display-name = "Num";
             bindings = <
 ___         _ KP_N1     _ KP_N2     _ KP_N3     _ KP_N4     _ KP_N5     _ KP_N6     _ KP_N7     _ KP_N8     _ KP_N9     _ KP_N0     ___
 ___         &cm_gui     &cm_alt     &cm_ctl     &cm_sft     _ F11       _ F12       &cm_sft     &cm_ctl     &cm_alt     &cm_gui     ___
@@ -276,6 +283,7 @@ ___         _ F1        _ F2        _ F3        _ F4        _ F5        _ F6    
         };
 
         cmd_layer {
+            display-name = "Cmd";
             bindings = <
 ___         _ MEH(Q)    _ MEH(W)    _ MEH(E)    _ MEH(R)    _ MEH(T)    _ MEH(Y)    _ VOL_D     _ C_MUTE     _ VOL_U    _ MEH(P)    ___
 ___         _ MEH(A)    _ MEH(S)    _ MEH(D)    _ MEH(F)    _ MEH(G)    _ MEH(H)    _ T_PRV     _ T_PP       _ T_NXT    _ MEH(SEMI) ___

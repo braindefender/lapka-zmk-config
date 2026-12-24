@@ -9,7 +9,7 @@ config ZMK_USB
 config ZMK_STUDIO
   default n
 
-config ZMK_SPLIT_BLE_ROLE_CENTRAL
+config ZMK_SPLIT_ROLE_CENTRAL
 	default y
 
 config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS

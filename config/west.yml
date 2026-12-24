@@ -1,12 +1,21 @@
 manifest:
-  defaults:
-    revision: v0.2
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    # Customized Prospector module fork (symbol modifiers, optional WPM meter)
+    - name: braindefender
+      url-base: https://github.com/braindefender
   projects:
+    # ZMK main (Zephyr 4.1) is required by the prospector-zmk-module
+    # feat/new-status-screens branch (the one with the Operator skin).
     - name: zmk
       remote: zmkfirmware
+      revision: main
       import: app/west.yml
+    # Pinned to the customized operator-custom branch of our fork
+    # (based on carrefinho feat/new-status-screens @ ed98221).
+    - name: prospector-zmk-module
+      remote: braindefender
+      revision: efe89cf5da7c09cb1a4464bd4dcb256c3d104015
   self:
     path: config
